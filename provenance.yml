@@ -5,6 +5,15 @@ artifacts:
   authentication/bureau-of-alcohol-tobacco-firearms-and-explosives-atf--authentication.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-10.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   conformance/bureau-of-alcohol-tobacco-firearms-and-explosives-atf--conformance.yml:
     method: unknown
     evidence: no authorship recorded
@@ -44,6 +53,9 @@ artifacts:
   heartbeat/2026-11-06.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/bureau-of-alcohol-tobacco-firearms-and-explosives-atf--ffl-locations.json:
     method: unknown
     evidence: no authorship recorded
@@ -53,7 +65,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -117,6 +129,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/bureau-of-alcohol-tobacco-firearms-and-explosives-atf--lifecycle.yml:
